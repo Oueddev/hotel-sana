@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hôtel Sana — Ouagadougou, Pissy | Réservation directe</title>
+<meta name="description" content="Hôtel Sana, Ouagadougou Pissy. Chambres climatisées, restaurant, parking privé, accueil 24h/24. Réservez directement, sans commission.">
+<meta name="theme-color" content="#123A32">
+<link rel="manifest" href="manifest.json">
+<style>
+:root{
+  --ink:#171512; --muted:#6B6257; --sand:#F1E9DC; --sand2:#E4D6C2;
+  --green:#123A32; --green-2:#1B5145; --terra:#B85C38; --gold:#C9A227;
+  --line:rgba(23,21,18,.12); --radius:18px;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:#FCFAF6;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.demo{background:var(--gold);color:#241C05;font-size:12.5px;letter-spacing:.02em;text-align:center;padding:7px 14px;font-weight:600}
+header{position:sticky;top:0;z-index:50;background:rgba(252,250,246,.94);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:.25s}
+header.scrolled{border-color:var(--line);box-shadow:0 6px 24px rgba(23,21,18,.06)}
+.nav{display:flex;align-items:center;gap:26px;height:72px}
+.brand{display:flex;align-items:center;gap:11px;margin-right:auto}
+.mark{width:40px;height:40px;border-radius:50%;background:var(--green);color:#F6EEDF;display:grid;place-items:center;font-family:var(--serif);font-size:20px;letter-spacing:.02em;border:1px solid rgba(201,162,39,.55)}
+.brand b{display:block;font-family:var(--serif);font-size:17px;letter-spacing:.09em;font-weight:400}
+.brand small{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+nav.links{display:flex;gap:22px;font-size:14px}
+nav.links a{color:#3E3A33;padding:6px 0;border-bottom:1px solid transparent}
+nav.links a:hover{border-color:var(--terra)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font-family:var(--sans);font-weight:600;font-size:14.5px;padding:14px 22px;border-radius:999px;background:var(--terra);color:#fff;transition:.2s}
+.btn:hover{background:#A34E2D;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--green);border:1px solid rgba(18,58,50,.35)}
+.btn.ghost:hover{background:rgba(18,58,50,.06);transform:none}
+.btn.small{padding:11px 18px;font-size:13.5px}
+.btn.wa{background:var(--green)}
+.btn.wa:hover{background:var(--green-2)}
+.hero{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;color:#FBF6EC;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2;background:
+  radial-gradient(120% 90% at 78% 8%,rgba(201,162,39,.35),transparent 55%),
+  radial-gradient(90% 80% at 12% 96%,rgba(184,92,56,.5),transparent 60%),
+  linear-gradient(160deg,#0E2F29 0%,#123A32 45%,#2A4A3C 100%)}
+.hero-bg::after{content:"";position:absolute;inset:0;opacity:.22;background-image:
+  repeating-linear-gradient(45deg,rgba(255,255,255,.12) 0 1px,transparent 1px 22px),
+  repeating-linear-gradient(-45deg,rgba(255,255,255,.08) 0 1px,transparent 1px 22px)}
+.hero-inner{padding:88px 0 150px}
+.eyebrow{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:#E8CFA0;margin:0 0 16px}
+.hero h1{font-size:clamp(38px,6.2vw,72px);letter-spacing:-.01em}
+.hero p.lead{max-width:520px;margin:18px 0 0;font-size:16.5px;color:rgba(251,246,236,.82)}
+.stars{display:inline-flex;align-items:center;gap:9px;margin-top:26px;font-size:13.5px;color:#F3E7CE;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);padding:8px 14px;border-radius:999px}
+.booking{position:relative;z-index:5;margin-top:-92px}
+.booking form{background:#fff;border-radius:var(--radius);box-shadow:0 24px 60px rgba(23,21,18,.14);padding:22px;display:grid;grid-template-columns:repeat(5,1fr) auto;gap:14px;align-items:end;border:1px solid rgba(23,21,18,.05)}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field label{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.field input,.field select{font-family:var(--sans);font-size:14.5px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#FCFAF6;color:var(--ink);width:100%}
+.field input:focus,.field select:focus{outline:2px solid rgba(184,92,56,.35);border-color:var(--terra)}
+.hint{font-size:12px;color:var(--muted);margin:10px 4px 0}
+section{padding:96px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,4vw,46px)}
+.sec-head p{margin:12px 0 0;color:var(--muted);max-width:520px;font-size:15.5px}
+.kicker{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);font-weight:700;margin:0 0 12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(23,21,18,.1)}
+.ph{position:relative;aspect-ratio:4/3;background:
+  linear-gradient(135deg,#E7DAC7,#D9C7AB 55%,#C9B392);display:grid;place-items:center;color:#6F5B41;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.ph::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.35) 0 8px,transparent 8px 16px);opacity:.35}
+.ph span{position:relative;z-index:1;background:rgba(255,255,255,.72);padding:6px 10px;border-radius:6px}
+.card-body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{font-size:23px}
+.card-body p{margin:0;color:var(--muted);font-size:14.5px}
+.price{margin-top:auto;padding-top:14px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line)}
+.price b{font-family:var(--serif);font-size:19px;font-weight:400}
+.price small{display:block;font-size:11.5px;color:var(--muted)}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:11.5px;color:#4A443B;background:var(--sand);padding:4px 9px;border-radius:999px}
+.band{background:var(--green);color:#F4EDE0}
+.band .kicker{color:#E0B86A}
+.band p{color:rgba(244,237,224,.78)}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.amenities{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 26px;margin-top:26px}
+.am{display:flex;gap:12px;align-items:flex-start;font-size:14.5px}
+.am svg{flex:0 0 22px;margin-top:2px;stroke:#E0B86A}
+.quote{font-family:var(--serif);font-size:clamp(22px,2.6vw,31px);line-height:1.35}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gal .ph:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:1/1}
+.gal .ph{aspect-ratio:1/1;border-radius:14px;overflow:hidden}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.info h2{font-size:clamp(28px,3.6vw,42px)}
+dl.contact{margin:0;display:grid;gap:18px}
+dl.contact div{border-top:1px solid var(--line);padding-top:14px}
+dl.contact dt{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:5px}
+dl.contact dd{margin:0;font-size:15.5px}
+.mapbox{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--sand);aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:26px}
+.mapbox svg{stroke:var(--green);opacity:.75}
+footer{background:#0E2A24;color:rgba(244,237,224,.75);padding:52px 0 32px;font-size:13.5px}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+.foot b{color:#F4EDE0;font-family:var(--serif);font-size:16px;letter-spacing:.08em;font-weight:400;display:block;margin-bottom:8px}
+.foot a:hover{color:#E0B86A}
+.legal{margin-top:34px;padding-top:18px;border-top:1px solid rgba(244,237,224,.14);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:rgba(244,237,224,.5)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;gap:9px;background:#25D366;color:#0B2D12;font-weight:700;font-size:14px;padding:13px 18px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+@media (max-width:980px){
+  nav.links{display:none}
+  .booking form{grid-template-columns:1fr 1fr;padding:18px}
+  .booking form .field:nth-child(5){grid-column:span 2}
+  .booking form .btn{grid-column:span 2}
+  .grid3{grid-template-columns:1fr}
+  .split,.info{grid-template-columns:1fr;gap:36px}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .gal .ph:nth-child(1){grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
+  section{padding:70px 0}
+  .hero-inner{padding:64px 0 130px}
+  .amenities{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration — tarifs et équipements à valider avec l'hôtel</div>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="mark">S</span>
+      <span><b>SANA HÔTEL</b><small>Ouagadougou · Pissy</small></span>
+    </a>
+    <nav class="links">
+      <a href="#chambres">Chambres</a>
+      <a href="#services">Services</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn small" href="#reserver">Réserver</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow">Hôtel · Ouagadougou, Burkina Faso</p>
+    <h1>Votre adresse<br>à Ouagadougou</h1>
+    <p class="lead">Chambres climatisées, restaurant, parking privé et accueil 24 h/24, à Pissy, au cœur de la capitale.</p>
+    <div class="stars">★ 3,5 / 5 · 149 avis Google · Réservation directe, sans commission</div>
+  </div>
+</section>
+
+<div class="wrap booking" id="reserver">
+  <form id="bookForm" novalidate>
+    <div class="field"><label for="in">Arrivée</label><input id="in" type="date" required></div>
+    <div class="field"><label for="out">Départ</label><input id="out" type="date" required></div>
+    <div class="field"><label for="room">Chambre</label>
+      <select id="room">
+        <option>Standard</option>
+        <option>Supérieure</option>
+        <option>Suite</option>
+        <option>Je ne sais pas encore</option>
+      </select>
+    </div>
+    <div class="field"><label for="adults">Personnes</label>
+      <select id="adults"><option>1</option><option selected>2</option><option>3</option><option>4</option></select>
+    </div>
+    <div class="field"><label for="rooms">Chambres</label>
+      <select id="rooms"><option selected>1</option><option>2</option><option>3</option></select>
+    </div>
+    <button class="btn wa" type="submit">Vérifier la disponibilité</button>
+  </form>
+  <p class="hint">Réponse immédiate sur WhatsApp. Aucune carte bancaire demandée à cette étape.</p>
+</div>
+
+<section id="chambres">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">Nos chambres</p>
+        <h2>Trois façons de se poser</h2>
+        <p>Toutes climatisées, avec salle de bain privée, Wi-Fi et petit-déjeuner en option.</p>
+      </div>
+      <a class="btn ghost" href="#reserver">Voir les disponibilités</a>
+    </div>
+    <div class="grid3">
+      <article class="card">
+        <div class="ph"><span>Photo chambre standard</span></div>
+        <div class="card-body">
+          <h3>Standard</h3>
+          <p>Lit double, bureau, climatisation, salle de bain privée. L'essentiel, bien fait.</p>
+          <div class="tags"><span class="tag">2 personnes</span><span class="tag">Wi-Fi</span><span class="tag">Climatisation</span></div>
+          <div class="price"><span><b>Tarif sur demande</b><small>Petit-déjeuner en option</small></span><a class="btn small" href="#reserver">Réserver</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><span>Photo chambre supérieure</span></div>
+        <div class="card-body">
+          <h3>Supérieure</h3>
+          <p>Plus d'espace, un coin salon et une vue dégagée sur le quartier.</p>
+          <div class="tags"><span class="tag">2 personnes</span><span class="tag">Coin salon</span><span class="tag">Wi-Fi</span></div>
+          <div class="price"><span><b>Tarif sur demande</b><small>Petit-déjeuner en option</small></span><a class="btn small" href="#reserver">Réserver</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph"><span>Photo suite</span></div>
+        <div class="card-body">
+          <h3>Suite</h3>
+          <p>Chambre et salon séparés, pour un séjour long ou un déplacement professionnel.</p>
+          <div class="tags"><span class="tag">3 personnes</span><span class="tag">Salon</span><span class="tag">Wi-Fi</span></div>
+          <div class="price"><span><b>Tarif sur demande</b><small>Petit-déjeuner en option</small></span><a class="btn small" href="#reserver">Réserver</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap split">
+    <div>
+      <p class="kicker">Services</p>
+      <h2 style="font-size:clamp(30px,4vw,46px)">Tout ce qu'il faut,<br>rien de superflu</h2>
+      <p style="margin-top:16px;max-width:440px">Un hôtel de ville, pour les voyageurs d'affaires comme pour les familles. L'accueil ne ferme jamais.</p>
+      <div class="amenities">
+        <div class="am"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="1.2" fill="#E0B86A" stroke="none"/></svg><span>Wi-Fi gratuit dans tout l'hôtel</span></div>
+        <div class="am"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="5" width="18" height="10" rx="2"/><path d="M7 19h10M12 15v4"/></svg><span>Climatisation dans chaque chambre</span></div>
+        <div class="am"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M5 3v8a4 4 0 0 0 8 0V3M9 11v10M17 3c-1.5 2-1.5 5 0 7v11"/></svg><span>Restaurant sur place</span></div>
+        <div class="am"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg><span>Parking privé</span></div>
+        <div class="am"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Réception 24 h/24</span></div>
+        <div class="am"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 20V9l9-5 9 5v11"/><path d="M9 20v-6h6v6"/></svg><span>Salle de réunion</span></div>
+      </div>
+    </div>
+    <div class="ph" style="aspect-ratio:4/5;border-radius:18px"><span>Photo façade ou piscine</span></div>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="kicker">Galerie</p><h2>L'hôtel en images</h2></div>
+      <p>Huit à dix photos suffisent : réception, chambres, restaurant, façade. Elles seront optimisées pour un chargement rapide en 3G.</p>
+    </div>
+    <div class="gal">
+      <div class="ph"><span>Façade</span></div>
+      <div class="ph"><span>Réception</span></div>
+      <div class="ph"><span>Chambre</span></div>
+      <div class="ph"><span>Restaurant</span></div>
+      <div class="ph"><span>Salle de bain</span></div>
+      <div class="ph"><span>Salon</span></div>
+      <div class="ph"><span>Terrasse</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding:76px 0">
+  <div class="wrap split">
+    <p class="quote">« Réservez chez nous plutôt que sur une plateforme : le prix est le même pour vous, et nous gardons la commission. »</p>
+    <div>
+      <p class="kicker">Réservation directe</p>
+      <p style="margin:0 0 22px">Sur une réservation de 100 000 F, une plateforme prélève 15 000 à 18 000 F. En direct, cet argent reste dans l'hôtel — et vous avez une réponse humaine, tout de suite.</p>
+      <a class="btn" href="#reserver">Réserver sans commission</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap info">
+    <div>
+      <p class="kicker">Nous trouver</p>
+      <h2>À Pissy,<br>facile d'accès</h2>
+      <dl class="contact">
+        <div><dt>Adresse</dt><dd>01 BP 567, Pissy<br>Ouagadougou, Burkina Faso</dd></div>
+        <div><dt>WhatsApp et réservations</dt><dd><a href="tel:+22651131306">+226 51 13 13 06</a></dd></div>
+        <div><dt>Standard</dt><dd><a href="tel:+22625313233">+226 25 31 32 33</a></dd></div>
+        <div><dt>Accueil</dt><dd>Ouvert 24 h/24, 7 jours sur 7</dd></div>
+      </dl>
+    </div>
+    <div>
+      <div class="mapbox">
+        <div>
+          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <p style="margin:14px 0 6px;font-family:var(--serif);font-size:20px">Hôtel Sana, Pissy</p>
+          <p style="margin:0 0 16px;color:var(--muted);font-size:14px">La carte interactive remplacera cet encadré dès la mise en ligne.</p>
+          <a class="btn ghost small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=H%C3%B4tel+Sana+Pissy+Ouagadougou">Ouvrir dans Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><b>SANA HÔTEL</b>Ouagadougou · Pissy<br>Burkina Faso</div>
+      <div><b>Réserver</b><a href="tel:+22651131306">+226 51 13 13 06</a><br><a href="#reserver">Demande de disponibilité</a></div>
+      <div><b>Le site</b><a href="#chambres">Chambres</a><br><a href="#services">Services</a><br><a href="#galerie">Galerie</a></div>
+      <div><b>Nous suivre</b><a href="#" aria-disabled="true">Facebook</a><br><a href="#" aria-disabled="true">Instagram</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Hôtel Sana. Tous droits réservés.</span><span>Maquette — Ben, développeur à Ouagadougou</span></div>
+  </div>
+</footer>
+
+<a class="fab" id="waFab" href="https://wa.me/22651131306" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+(function(){
+  var h=document.getElementById('top');
+  window.addEventListener('scroll',function(){h.classList.toggle('scrolled',window.scrollY>10);});
+
+  var din=document.getElementById('in'), dout=document.getElementById('out');
+  var today=new Date(), iso=function(d){return d.toISOString().slice(0,10);};
+  din.min=iso(today); dout.min=iso(today);
+  var pad=function(n){return (n<10?'0':'')+n;};
+  var fr=function(v){if(!v)return '';var p=v.split('-');return p[2]+'/'+p[1]+'/'+p[0];};
+  din.addEventListener('change',function(){
+    if(!din.value)return;
+    var d=new Date(din.value); d.setDate(d.getDate()+1);
+    dout.min=iso(d);
+    if(dout.value && dout.value<=din.value){dout.value=iso(d);}
+  });
+
+  document.getElementById('bookForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!din.value||!dout.value){alert('Choisissez vos dates d\'arrivée et de départ.');return;}
+    if(dout.value<=din.value){alert('La date de départ doit être après la date d\'arrivée.');return;}
+    var msg='Bonjour Hôtel Sana, je souhaite réserver.\n'
+      +'Arrivée : '+fr(din.value)+'\n'
+      +'Départ : '+fr(dout.value)+'\n'
+      +'Chambre : '+document.getElementById('room').value+'\n'
+      +'Personnes : '+document.getElementById('adults').value+'\n'
+      +'Nombre de chambres : '+document.getElementById('rooms').value+'\n'
+      +'Pouvez-vous me confirmer la disponibilité et le tarif ?';
+    window.open('https://wa.me/22651131306?text='+encodeURIComponent(msg),'_blank');
+  });
+})();
+</script>
+</body>
+</html>
